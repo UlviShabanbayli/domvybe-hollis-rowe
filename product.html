@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hollis &amp; Rowe</title>
+  <meta name="description" content="Full-grain leather bags, small leather goods and accessories, cut and stitched by hand.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232b2622'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='16' fill='%23fbf8f1' text-anchor='middle'%3EO%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="speculationrules">
+    { "prerender": [{ "where": { "href_matches": "*/product.html?*" }, "eagerness": "moderate" }] }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <p class="announcement">Complimentary delivery on orders over $250</p>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <button class="icon-button site-header__menu" popovertarget="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+
+      <nav class="site-nav" aria-label="Main">
+        <a href="shop.html?category=bags">Bags</a>
+        <a href="shop.html?category=small-leather-goods">Small leather goods</a>
+        <a href="shop.html?category=accessories">Accessories</a>
+      </nav>
+
+      <a class="logo" href="index.html" aria-label="Hollis &amp; Rowe home">HOLLIS &amp; ROWE</a>
+
+      <div class="site-header__actions">
+        <a class="text-link" href="#search">Search</a>
+        <a class="text-link hide-mobile" href="#account">Account</a>
+        <a class="text-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu" popover>
+    <div class="mobile-menu__head">
+      <span class="logo">HOLLIS &amp; ROWE</span>
+      <button class="icon-button" popovertarget="mobile-menu" popovertargetaction="hide" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="shop.html?category=bags">Bags</a>
+      <a href="shop.html?category=small-leather-goods">Small leather goods</a>
+      <a href="shop.html?category=accessories">Accessories</a>
+      <a href="shop.html">Shop all</a>
+      <a href="#account">Account</a>
+    </nav>
+  </div>
+
+    <main id="main" class="container product" data-product>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="shop.html" data-crumb-category>Shop</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page" data-crumb></span>
+    </nav>
+
+    <div class="product__layout">
+      <section class="gallery" aria-label="Product images">
+        <div class="gallery__main">
+          <img class="gallery__image" data-main-image src="" alt="" width="1000" height="1000">
+        </div>
+        <div class="gallery__thumbs" data-thumbs></div>
+      </section>
+
+      <section class="buy" aria-labelledby="product-name">
+        <p class="buy__badge" data-badge hidden></p>
+        <h1 id="product-name" class="buy__name" data-name></h1>
+        <p class="buy__price" data-price></p>
+        <p class="buy__description" data-description></p>
+
+        <form class="buy__form" data-buy-form>
+          <fieldset class="option">
+            <legend>Colour: <span data-colour-name></span></legend>
+            <div class="option__swatches" data-colours></div>
+          </fieldset>
+
+          <fieldset class="option" data-size-field hidden>
+            <legend>
+              Size
+              <button class="size-guide-btn" type="button" popovertarget="size-guide">Size guide</button>
+            </legend>
+            <div class="option__sizes" data-sizes></div>
+          </fieldset>
+
+          <button class="button button--dark button--block" type="submit" data-add>Add to cart</button>
+          <p class="buy__note">Complimentary delivery over $250 · Free 30-day returns</p>
+        </form>
+
+        <div class="accordion">
+          <details name="product-info" open>
+            <summary>Details</summary>
+            <ul class="accordion__list" data-details></ul>
+          </details>
+          <details name="product-info">
+            <summary>Materials &amp; care</summary>
+            <p>Full-grain, vegetable-tanned leather from a family tannery. Wipe with a dry cloth and condition twice a year. It darkens and softens with use — that is the point.</p>
+          </details>
+          <details name="product-info">
+            <summary>Delivery &amp; returns</summary>
+            <p>Complimentary delivery on orders over $250, otherwise $15. Returns are free within 30 days in original condition.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <section class="section related" aria-labelledby="related-title">
+      <div class="section-head">
+        <h2 id="related-title" class="section-title">You may also like</h2>
+      </div>
+      <ul class="grid grid--related" data-related></ul>
+    </section>
+
+    <p class="not-found" data-not-found hidden>We couldn't find that piece. <a class="underline" href="shop.html">Back to the shop</a></p>
+  </main>
+
+  <div id="size-guide" class="size-guide" popover>
+    <h2>Size guide</h2>
+    <p data-size-guide-text></p>
+    <button class="text-link underline" type="button" popovertarget="size-guide" popovertargetaction="hide">Close</button>
+  </div>
+
+  <div class="sticky-buy" data-sticky-buy aria-hidden="true">
+    <div>
+      <p class="sticky-buy__name" data-sticky-name></p>
+      <p class="sticky-buy__price" data-sticky-price></p>
+    </div>
+    <button class="button button--dark" type="button" data-sticky-add tabindex="-1">Add to cart</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <span class="logo">HOLLIS &amp; ROWE</span>
+        <p>Full-grain leather goods, made slowly.</p>
+      </div>
+      <nav aria-label="Shop">
+        <h3>Shop</h3>
+        <a href="shop.html?category=bags">Bags</a>
+        <a href="shop.html?category=small-leather-goods">Small leather goods</a>
+        <a href="shop.html?category=accessories">Accessories</a>
+      </nav>
+      <nav aria-label="Help">
+        <h3>Help</h3>
+        <a href="#delivery">Delivery</a>
+        <a href="#returns">Returns</a>
+        <a href="#care">Leather care</a>
+      </nav>
+      <nav aria-label="About">
+        <h3>About</h3>
+        <a href="#process">Our process</a>
+        <a href="#repairs">Repairs</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <p class="container site-footer__legal">© 2026 Hollis &amp; Rowe — a design demo, not a real store.</p>
+  </footer>
+
+  <cart-drawer></cart-drawer>
+  <script type="module" src="js/product.js"></script>
+</body>
+</html>

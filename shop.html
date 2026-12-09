@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop all — Hollis &amp; Rowe</title>
+  <meta name="description" content="Shop Hollis &amp; Rowe bags, small leather goods and accessories in cognac and black full-grain leather.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232b2622'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='16' fill='%23fbf8f1' text-anchor='middle'%3EO%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="speculationrules">
+    { "prerender": [{ "where": { "href_matches": "*/product.html?*" }, "eagerness": "moderate" }] }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <p class="announcement">Complimentary delivery on orders over $250</p>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <button class="icon-button site-header__menu" popovertarget="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+
+      <nav class="site-nav" aria-label="Main">
+        <a href="shop.html?category=bags">Bags</a>
+        <a href="shop.html?category=small-leather-goods">Small leather goods</a>
+        <a href="shop.html?category=accessories">Accessories</a>
+      </nav>
+
+      <a class="logo" href="index.html" aria-label="Hollis &amp; Rowe home">HOLLIS &amp; ROWE</a>
+
+      <div class="site-header__actions">
+        <a class="text-link" href="#search">Search</a>
+        <a class="text-link hide-mobile" href="#account">Account</a>
+        <a class="text-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu" popover>
+    <div class="mobile-menu__head">
+      <span class="logo">HOLLIS &amp; ROWE</span>
+      <button class="icon-button" popovertarget="mobile-menu" popovertargetaction="hide" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="shop.html?category=bags">Bags</a>
+      <a href="shop.html?category=small-leather-goods">Small leather goods</a>
+      <a href="shop.html?category=accessories">Accessories</a>
+      <a href="shop.html">Shop all</a>
+      <a href="#account">Account</a>
+    </nav>
+  </div>
+
+    <main id="main" class="container shop">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="shop.html">Shop</a>
+      <span aria-hidden="true" data-crumb-sep hidden>/</span>
+      <span aria-current="page" data-crumb></span>
+    </nav>
+
+    <header class="shop__head">
+      <h1 class="shop__title" data-title>Shop all</h1>
+      <p class="shop__intro" data-intro>Every piece in the collection, cut from vegetable-tanned leather.</p>
+    </header>
+
+    <form class="toolbar" data-filters aria-label="Filter and sort">
+      <div class="filters">
+        <fieldset class="chips">
+          <legend class="visually-hidden">Category</legend>
+          <label class="chip"><input type="radio" name="category" value="all" checked> All</label>
+          <label class="chip"><input type="radio" name="category" value="bags"> Bags</label>
+          <label class="chip"><input type="radio" name="category" value="small-leather-goods"> Small leather goods</label>
+          <label class="chip"><input type="radio" name="category" value="accessories"> Accessories</label>
+        </fieldset>
+        <fieldset class="chips">
+          <legend class="visually-hidden">Colour</legend>
+          <label class="chip chip--swatch" style="--swatch:#8b4a24"><input type="checkbox" name="colour" value="cognac"> Cognac</label>
+          <label class="chip chip--swatch" style="--swatch:#1d1a18"><input type="checkbox" name="colour" value="black"> Black</label>
+        </fieldset>
+        <fieldset class="chips">
+          <legend class="visually-hidden">Price</legend>
+          <label class="chip"><input type="radio" name="price" value="0-150"> Under $150</label>
+          <label class="chip"><input type="radio" name="price" value="150-400"> $150–$400</label>
+          <label class="chip"><input type="radio" name="price" value="400-9999"> Over $400</label>
+        </fieldset>
+        <button class="clear-filters" type="reset">Clear filters</button>
+      </div>
+
+      <div class="toolbar__end">
+        <p class="count" aria-live="polite"><span data-count>12</span> pieces</p>
+        <label class="sort">
+          <span class="visually-hidden">Sort by</span>
+          <select name="sort">
+            <button><selectedcontent></selectedcontent></button>
+            <option value="featured" selected>Featured</option>
+            <option value="new">Newest</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+          </select>
+        </label>
+      </div>
+    </form>
+
+    <ul class="grid" data-grid></ul>
+    <p class="empty" data-empty hidden>No pieces match these filters. <button class="text-link underline" type="button" data-clear>Clear filters</button></p>
+
+    <div class="load-more">
+      <button class="button button--outline" type="button" data-more hidden>Load more</button>
+    </div>
+  </main>
+
+  <template id="editorial-tile">
+    <li class="grid__editorial">
+      <a href="#repairs">
+        <img src="assets/img/lifestyle/editorial.webp" alt="" width="928" height="1152" loading="lazy">
+        <span class="eyebrow">Repairs for life</span>
+        <span class="grid__editorial-title">Made to be mended, not replaced.</span>
+      </a>
+    </li>
+  </template>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <span class="logo">HOLLIS &amp; ROWE</span>
+        <p>Full-grain leather goods, made slowly.</p>
+      </div>
+      <nav aria-label="Shop">
+        <h3>Shop</h3>
+        <a href="shop.html?category=bags">Bags</a>
+        <a href="shop.html?category=small-leather-goods">Small leather goods</a>
+        <a href="shop.html?category=accessories">Accessories</a>
+      </nav>
+      <nav aria-label="Help">
+        <h3>Help</h3>
+        <a href="#delivery">Delivery</a>
+        <a href="#returns">Returns</a>
+        <a href="#care">Leather care</a>
+      </nav>
+      <nav aria-label="About">
+        <h3>About</h3>
+        <a href="#process">Our process</a>
+        <a href="#repairs">Repairs</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <p class="container site-footer__legal">© 2026 Hollis &amp; Rowe — a design demo, not a real store.</p>
+  </footer>
+
+  <cart-drawer></cart-drawer>
+  <script type="module" src="js/shop.js"></script>
+</body>
+</html>
